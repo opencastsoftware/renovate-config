@@ -12,5 +12,10 @@
     "osvVulnerabilityAlerts": true,
     "vulnerabilityAlerts": {
       "enabled": true
-    }
+    },
+    "packageRules": [
+      {
+        "minimumReleaseAge": "3 days"
+      }
+    ]
 }
